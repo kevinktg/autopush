@@ -1,0 +1,35 @@
+{
+  "name": "research-presentation-ai",
+  "version": "1.0.0",
+  "description": "AI-powered research presentation workflow with 2025 web technologies",
+  "main": "api-chat.js",
+  "scripts": {
+    "start": "node api-chat.js",
+    "dev": "nodemon api-chat.js",
+    "enhance": "enhance-index-simple.bat",
+    "organize": "organize-files.bat",
+    "publish": "publish-github.bat"
+  },
+  "keywords": [
+    "research",
+    "presentation",
+    "ai",
+    "workflow",
+    "2025",
+    "tailwind",
+    "alpinejs"
+  ],
+  "author": "Research-to-Publication Workflow",
+  "license": "MIT",
+  "dependencies": {
+    "openai": "^4.20.1",
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

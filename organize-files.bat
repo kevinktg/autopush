@@ -140,5 +140,5 @@ echo - reports/   : %report_count% files
 echo - documents/ : %doc_count% files
 echo - research/  : %research_count% files
 echo.
-echo Run 'git add . && git commit -m "Organize files"' to commit changes
+echo Next: Run enhance-index-simple.bat to create the presentation
 pause

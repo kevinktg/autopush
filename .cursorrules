@@ -1,0 +1,179 @@
+# Research-to-Publication Workflow Template - Cursor Rules
+
+## 🎯 Project Overview
+
+This is a comprehensive research-to-publication workflow template that transforms research materials into polished, interactive web presentations. The project follows SPARC methodology for systematic development and includes automated file organization, AI-enhanced content, and GitHub Pages publishing.
+
+## 📁 File Organization Structure
+
+- `audio/` - Audio files (mp3, wav, m4a, aac, flac) with `audio_` prefix
+- `reports/` - HTML files categorized by size (email*\* for <10KB, website*\* for larger)
+- `documents/` - PDF, DOC, TXT, MD files with `document_` prefix
+- `research/` - Images, data files (png, jpg, csv, json, xml) with `research_` prefix
+- `migration-{folder}/` - Source folders containing unorganized files from zip extraction
+- `index.html` - Main presentation page (enhanced with GSAP animations and branding)
+- `email.html` - Email-optimized version for sharing
+
+## 🏗️ SPARC Methodology Implementation
+
+### Specification (S)
+
+- Always define clear requirements before coding
+- Document file type support and naming conventions
+- Specify error handling and edge cases
+
+### Pseudocode (P)
+
+- Write clear pseudocode for complex file operations
+- Plan the file organization logic step-by-step
+- Consider edge cases in the planning phase
+
+### Architecture (A)
+
+- Maintain modular design for file processing
+- Separate concerns: file detection, categorization, and movement
+- Use consistent naming conventions across all components
+
+### Refinement (R)
+
+- Test file organization with various file types
+- Validate naming conventions and folder structure
+- Ensure error handling covers all scenarios
+
+### Completion (C)
+
+- Verify all files are properly categorized
+- Test the complete workflow from unzip to organization
+- Document any deviations or special cases
+
+## 💻 Development Guidelines
+
+### Code Style
+
+- Use descriptive variable names (e.g., `audio_count`, `report_count`)
+- Add clear comments explaining file categorization logic
+- Follow consistent indentation and formatting
+
+### File Processing Rules
+
+- **Audio Files**: Rename to `audio_1.mp3`, `audio_2.wav`, etc.
+- **HTML Reports**: Categorize by size (<10KB = email*, ≥10KB = website*)
+- **Documents**: Rename to `document_1.pdf`, `document_2.docx`, etc.
+- **Research Files**: Rename to `research_1.png`, `research_2.csv`, etc.
+
+### Error Handling
+
+- Check if directories exist before file operations
+- Handle missing files gracefully
+- Provide clear error messages for debugging
+
+### Testing Considerations
+
+- Test with various file types and sizes
+- Verify folder creation and file movement
+- Test edge cases (empty folders, duplicate names)
+
+## 🎨 UI/UX Guidelines (Dark Mode Preference)
+
+### Design System
+
+- **Dark Theme**: Backgrounds (#1a1a1a, #2d2d2d)
+- **Typography**: Light text (#ffffff, #e0e0e0) with high contrast
+- **Accent Colors**: #4a9eff (blue), #50fa7b (green)
+- **Branding**: Logo integration and consistent visual identity
+
+### Interactive Features
+
+- **Audio Player**: Autoplay with custom controls and visualizations
+- **AI Chat Interface**: Integrated DocGPT for Q&A on research content
+- **GSAP Animations**: Smooth transitions and data storytelling
+- **Responsive Design**: Mobile-first approach with touch interactions
+
+### Presentation Enhancement
+
+- **Statistical Visualizations**: Interactive charts and data displays
+- **Storyline Flow**: Guided narrative through research findings
+- **Professional Polish**: Transform AI-generated appearance to sleek, branded design
+
+## 📝 Documentation Standards
+
+- Keep README.md updated with latest features
+- Document any changes to file organization logic
+- Include usage examples and troubleshooting guides
+- Maintain clear commit messages
+
+## 🔧 Technical Requirements
+
+### Scripting & Automation
+
+- **Windows Batch Scripts**: File organization and enhancement automation
+- **Git Integration**: Automated repository forking and publishing
+- **GitHub Pages**: Instant deployment and hosting
+- **Cross-Platform**: Consider PowerShell alternatives for broader compatibility
+
+### Web Technologies
+
+- **HTML5/CSS3**: Modern semantic markup and styling
+- **JavaScript/GSAP**: Advanced animations and interactivity
+- **Audio APIs**: Web Audio API for custom player controls
+- **AI Integration**: DocGPT or similar for content Q&A
+
+### Performance & Compatibility
+
+- **Responsive Design**: Mobile-first with progressive enhancement
+- **Cross-Browser**: Support for modern browsers (Chrome, Firefox, Safari, Edge)
+- **Loading Optimization**: Efficient asset loading and caching
+- **Accessibility**: WCAG compliance for inclusive design
+
+## 🚀 Workflow Integration
+
+### Core Scripts
+
+1. **organize-files.bat** - Renames and organizes files from zip extraction
+2. **enhance-index.bat** - Embeds audio autoplay, AI chat, and enhances presentation
+3. **publish-github.bat** - Forks template, pushes to new repo, publishes GitHub Pages
+
+### Workflow Steps
+
+1. **Research Drop** - Unzip research files into template
+2. **File Organization** - Run organize-files.bat to categorize and rename
+3. **Content Enhancement** - Run enhance-index.bat to add audio and AI features
+4. **Publication** - Run publish-github.bat to deploy to GitHub Pages
+5. **Distribution** - Email HTML with links to repo, website, and NotebookLM
+
+### Future Enhancements
+
+- **Branding Integration** - Sleek CSS with advanced animations and logo
+- **GSAP Storytelling** - Interactive data visualizations and statistical presentations
+- **Email Automation** - Automated email distribution with tracking
+- **Video Tutorials** - Step-by-step video guides for users
+
+## 🎯 Quality Assurance
+
+- Test file organization with real-world scenarios
+- Validate naming conventions are followed
+- Ensure no files are lost during processing
+- Verify folder structure integrity
+
+## 📚 Best Practices
+
+### Development Workflow
+
+- **Backup Strategy**: Always backup files before running automation scripts
+- **Testing Protocol**: Test with sample data before processing important research
+- **Naming Conventions**: Maintain consistent file naming patterns across all scripts
+- **Error Handling**: Document special cases and edge scenarios
+
+### Content Management
+
+- **Research Validation**: Verify data integrity before publication
+- **Audio Quality**: Ensure audio files meet presentation standards
+- **Content Review**: Review AI-generated enhancements for accuracy
+- **Brand Consistency**: Maintain visual identity across all presentations
+
+### Distribution Strategy
+
+- **Repository Management**: Keep template clean and up-to-date
+- **Documentation**: Provide clear instructions for template usage
+- **Support Resources**: Include troubleshooting guides and video tutorials
+- **Feedback Loop**: Collect user feedback to improve workflow efficiency

@@ -1,0 +1,19 @@
+{
+  "name": "research-presentation-template",
+  "version": "1.0.0",
+  "description": "Automated research-to-publication workflow with AI chat",
+  "main": "api-chat.js",
+  "scripts": {
+    "start": "node api-chat.js",
+    "dev": "node api-chat.js"
+  },
+  "dependencies": {
+    "ai": "^5.0.23",
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "openai": "^4.28.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
